@@ -1,8 +1,8 @@
 Basically it’s a new and bigger (compared with config server) auction system 
-1. Get familiar with prebid server architecture, task: add new demands
-1. Get familiar with Go Lang: prebid sever programming language
-1. Deeper understanding of OpenRTB protocal
-1. System performance and optimization
-1. Metrics setup: reference TAM, also need to pull data for Demand for revenue related one
-1. Tune and adjust auction based on performance metrics ()
-1. More
+1. Go Lang: prebid sever programming language (Ric)
+1. prebid server architecture, initial task: add new demands (Ric)
+1. Deeper understanding of [OpenRTB protocol](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf) (Ric)
+1. System performance and optimization (Ric & Qili)
+1. Metrics setup (refer to TAM dashboard) (Ric & Qili)
+1. Tune and adjust auction based on performance metrics (Ric & Qili)
+1. New Adapter for in-house Demand TBD
