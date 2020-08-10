@@ -1,4 +1,5 @@
 Basically it’s a new and bigger (compared with config server) auction system 
+1. Header bidding & [Prebid](http://prebid.org/)
 1. Go Lang: prebid sever programming language (Ric)
 1. prebid server architecture, initial task: add new demands (Ric)
 1. Deeper understanding of [OpenRTB protocol](https://www.iab.com/wp-content/uploads/2016/03/OpenRTB-API-Specification-Version-2-5-FINAL.pdf) (Ric)
